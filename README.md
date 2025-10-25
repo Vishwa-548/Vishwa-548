@@ -6,9 +6,7 @@
 - 🌱 Currently exploring **Full Stack Development**  
 - 🧠 Sharpening my **problem-solving** skills with DSA  
 - ⚙️ Love working with **Python** and **Java**   
-- 📫 Reach me on:  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vishwa-b-34039b328)  
-  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bvishwa04@gmail.com)  
+- 📫 Reach me on:  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vishwa-b-34039b328)  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bvishwa04@gmail.com)  
  
 
 ---
